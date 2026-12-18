@@ -1,0 +1,20 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+[Tt]est[Rr]esults/
+artifacts/
+publish/
+
+# Local IDE settings
+.vs/
+.idea/
+*.user
+*.suo
+
+# Machine-specific configuration
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+*.pfx
+*.log
